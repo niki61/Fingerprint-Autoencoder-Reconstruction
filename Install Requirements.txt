@@ -1,0 +1,2 @@
+Bash
+pip install tensorflow opencv-python numpy scikit-learn matplotlib
