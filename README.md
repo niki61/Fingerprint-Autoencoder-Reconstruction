@@ -50,7 +50,7 @@ Synthetic Generation: Expanding the decoder to generate synthetic fingerprint pa
 
 ---
 
-### Technical Highlights for your 7th Semester:
+### Technical Highlights for you:
 * **Image Enhancement:** Your use of `cv2.equalizeHist` is a great talking point for your project viva; it shows you understand that biometric systems need high contrast to identify ridges clearly.
 * **Autoencoder Logic:** You are using the **Functional API** (`layers.Input`, etc.) rather than a simple `Sequential` model. This is more advanced and allows you to name specific layers like "latent_space" for easier feature extraction later.
 * **Normalization:** Dividing by `255.0` is critical for neural network convergence, showing strong foundational knowledge in Deep Learning.
